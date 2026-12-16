@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="46" viewBox="0 0 246 46">
+<title>Visitar o site oficial</title>
+<rect x=".5" y=".5" width="245" height="45" rx="6" fill="#311117" stroke="#b28b43"/>
+<path d="M22 23l4-4 4 4-4 4Z" fill="#d9be79"/>
+<text x="119" y="27.5" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="1.5" fill="#f8f3eb">VISITAR O SITE</text>
+<path d="M208 28l10-10m-10 0h10v10" stroke="#d9be79" stroke-width="1.6" fill="none"/>
+</svg>
