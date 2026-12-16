@@ -10,7 +10,7 @@
 
 </div>
 
-[![Abertura no desktop com o livro sobre um pedestal e as opções de reservar e ler um trecho](assets/inicio-desktop.jpg)](assets/inicio-desktop.jpg)
+[![Abertura no desktop com o livro sobre um pedestal e as opções de reservar e ler um trecho](assets/inicio-desktop-v2.jpg)](assets/inicio-desktop-v2.jpg)
 
 ## Da capa à primeira leitura
 
@@ -21,22 +21,22 @@ A capa orienta a identidade visual da página. O vinho e o dourado reaparecem na
 ## A experiência no celular
 
 <p align="center">
-  <a href="assets/inicio-mobile.jpg"><img src="assets/inicio-mobile.jpg" width="31%" alt="Abertura no celular com a capa acima do título e dos botões"></a>&nbsp;
-  <a href="assets/universo-mobile.jpg"><img src="assets/universo-mobile.jpg" width="31%" alt="Carta do Trono em destaque entre duas cartas do carrossel"></a>&nbsp;
-  <a href="assets/oferta-mobile.jpg"><img src="assets/oferta-mobile.jpg" width="31%" alt="Oferta no celular com galeria do livro, preço e botão de compra"></a>
+  <a href="assets/inicio-mobile-v2.jpg"><img src="assets/inicio-mobile-v2.jpg" width="31%" alt="Abertura no celular com a capa acima do título e dos botões"></a>&nbsp;
+  <a href="assets/universo-mobile-v2.jpg"><img src="assets/universo-mobile-v2.jpg" width="31%" alt="Carta do Trono em destaque entre duas cartas do carrossel"></a>&nbsp;
+  <a href="assets/oferta-mobile-v2.jpg"><img src="assets/oferta-mobile-v2.jpg" width="31%" alt="Oferta no celular com galeria do livro, preço e botão de compra"></a>
 </p>
 
 No desktop, o texto divide a tela com o livro. No celular, a capa abre a página e os dois caminhos aparecem um abaixo do outro. O carrossel mantém parte das cartas vizinhas à vista para indicar que há mais conteúdo nas laterais.
 
 ## Sete cartas para conhecer a alegoria
 
-[![Carrossel no desktop com as sete cartas da obra e o Trono em primeiro plano](assets/universo-desktop.jpg)](assets/universo-desktop.jpg)
+[![Carrossel no desktop com as sete cartas da obra e o Trono em primeiro plano](assets/universo-desktop-v2.jpg)](assets/universo-desktop-v2.jpg)
 
 O Rei, o Cuco e o Bobo da Corte estão entre as figuras que o leitor encontra antes da amostra. Cada carta apresenta uma ideia da obra. Na seção seguinte, um leitor incorporado permite folhear as primeiras páginas sem sair do site.
 
 ## A oferta e a reserva
 
-[![Oferta de pré-venda no desktop com galeria à esquerda e informações de compra à direita](assets/oferta-desktop.jpg)](assets/oferta-desktop.jpg)
+[![Oferta de pré-venda no desktop com galeria à esquerda e informações de compra à direita](assets/oferta-desktop-v2.jpg)](assets/oferta-desktop-v2.jpg)
 
 A galeria reúne quatro vistas do exemplar, incluindo as páginas abertas e a contracapa. Ao iniciar a reserva, o visitante preenche os dados de entrega e pode revisá-los em uma segunda etapa.
 
@@ -55,6 +55,6 @@ A galeria reúne quatro vistas do exemplar, incluindo as páginas abertas e a co
 
 [Explorar o site oficial ↗](https://otronodasdecisoes.com.br/)
 
-<sub>Capturas locais da versão de pré-venda. A oferta retratada é a da época do projeto.</sub>
+<sub>Capturas do site publicado na versão de pré-venda. A oferta retratada é a da época do projeto.</sub>
 
 </div>
